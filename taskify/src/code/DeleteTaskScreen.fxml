@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="code.AddDeleteController">
+    <Label text="Delete Tasks"/>
+    <ListView fx:id="deleteTaskListView"/>
+    <Button text="Delete Selected" onAction="#onDeleteSelected"/>
+    <Button text="Cancel" onAction="#onCancelDelete"/>
+</VBox>
